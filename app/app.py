@@ -17,7 +17,7 @@ def create_app():
         """Возвращает сведения о приложении."""
         return jsonify(
             service="devops-ci-app",
-            version="1.0.0",
+            version="1.1.0-Ivanovskii",
             status="running",
         )
 
